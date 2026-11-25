@@ -25,6 +25,17 @@ show_links:
   youtube: "https://www.youtube.com/playlist?list=PLNR17gdMWopE"
 
 episodes:
+  - number: 21
+    title: "第21回 間も情報である"
+    date: 2026-11-25
+    description: "カワヤンが、クラシック音楽を教会の音楽からたどり直す。録音ができる前、作曲家は楽譜を売っていた。十二音の技法はホラー映画の音楽になり、ドラクエ2の塔の曲にも、しれっと使われているらしい。明治の偉い人たちは、ヨーロッパの流行りの音楽に痺れて帰ってきたのだろう。そう思うと、ちょっとかわいい。最後に、黙っているところを切るかどうかでもめる。オダキンは、間も情報だと言う。"
+    recording: "2026.10.19 収録 3/3"
+    links:
+      listen: "https://listen.style/p/space-rock-diner/ep21"
+    references:
+      - {label: "ドラゴンクエスト（すぎやまこういちの音楽）", url: "https://www.dragonquest.jp/"}
+      - {label: "ジョン・コルトレーン「Giant Steps」", url: "https://www.johncoltrane.com/"}
+      - {label: "のらじお", url: "https://open.spotify.com/show/3TuK58U8pNEiDwiM6xJIRm"}
   - number: 20
     title: "第20回 陳腐なものをちゃんと陳腐に作る"
     date: 2026-11-21

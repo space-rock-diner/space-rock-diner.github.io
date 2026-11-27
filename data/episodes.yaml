@@ -25,6 +25,16 @@ show_links:
   youtube: "https://www.youtube.com/playlist?list=PLNR17gdMWopE"
 
 episodes:
+  - number: 22
+    title: "第22回 松戸は地の果てだった"
+    date: 2026-11-28
+    description: "カワヤンは、AIが回を切る位置に納得がいっていない。そんな話から、オダキンが秩父をすすめはじめる。明治の政府に逆らって立ち上がった土地で、シンボルの山は石灰を掘られて削れていく。十二月の二日と三日は夜祭で、路上に屋台が並び、地元の人が酒をふるまう。池袋からは、窓のやたら大きい特急で行ける。小学生のオダキンにとって、松戸は地の果てだった。マウンテンバイクで秩父の林道に挑み、二度しくじった話もある。"
+    recording: "2026.11.2 収録 1/3"
+    links:
+      listen: "https://listen.style/p/space-rock-diner/ep22"
+    references:
+      - {label: "秩父夜祭（毎年 12 月 2・3 日、秩父観光協会）", url: "https://www.chichibuji.gr.jp/event/yomatsuri/"}
+      - {label: "西武の特急ラビュー（池袋から秩父へ）", url: "https://www.seiburailway.jp/railway/laview/"}
   - number: 21
     title: "第21回 間も情報である"
     date: 2026-11-25

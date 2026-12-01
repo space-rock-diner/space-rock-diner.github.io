@@ -25,6 +25,17 @@ show_links:
   youtube: "https://www.youtube.com/playlist?list=PLNR17gdMWopE"
 
 episodes:
+  - number: 23
+    title: "第23回 落ちていく人には世界が平らに見える"
+    date: 2026-12-02
+    description: "お便りが二通届いた。一通は、間の長さはそれほど気にならない、カワヤンの笑い声が好きだ、と。もう一通は、オダキンのマストドンから番組にたどり着いた人で、『三体』の智子は物理として筋が通っているのか、という質問。陽子の大きさのスーパーコンピューターに、十一次元。丸まっていて見えない次元。今の物理の考え方では、全然無理だそうだ。話は量子重力の流行り廃りから、マスロックへと流れ、ブラックホールに落ちていく人の目に映る景色にたどり着く。外の世界は、だんだん平べったくなる。"
+    recording: "2026.11.2 収録 2/3"
+    links:
+      listen: "https://listen.style/p/space-rock-diner/ep23"
+    references:
+      - {label: "劉慈欣『三体』（早川書房）", url: "https://www.hayakawa-online.co.jp/shop/g/g0000614488/"}
+      - {label: "Mrs. GREEN APPLE「ライラック」（マスロックの影響があるかも、という話。公式 MV）", url: "https://www.youtube.com/watch?v=QjrkrVmC-8M"}
+      - {label: "ブラックホールのまわりを飛ぶ viewer（話の中で画面に出したもの）", url: "https://sogebu.github.io/blackhole-ray-marching/"}
   - number: 22
     title: "第22回 松戸は地の果てだった"
     date: 2026-11-28

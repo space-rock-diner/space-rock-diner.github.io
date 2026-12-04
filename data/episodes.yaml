@@ -25,6 +25,16 @@ show_links:
   youtube: "https://www.youtube.com/playlist?list=PLNR17gdMWopE"
 
 episodes:
+  - number: 24
+    title: "第24回 わざとCDの裏に傷をつける"
+    date: 2026-12-05
+    description: "カワヤンが Zoom の音を音楽用に切り替えて、自分で作っている音楽の道具を鳴らす。単音を弾けばパワーコードになり、ときどき思いがけない音が混ざる。サイコロを転がして音楽を作った人たちがいた。わざと CD の裏に傷をつけて、音飛びを録った人たちもいた。AI の歌声は、人生がなくても人の心をゆさぶりはじめている。最後は、ラムラッシーでカレー屋を延命する話になる。"
+    recording: "2026.11.2 収録 3/3"
+    links:
+      listen: "https://listen.style/p/space-rock-diner/ep24"
+    references:
+      - {label: "カレー堂えぴす（カワヤンの店、茨城・守谷）", url: "https://currydo-epice.com/"}
+      - {label: "Max（Cycling '74。偶然の音楽を作るのに向いていた、とカワヤン）", url: "https://cycling74.com/products/max"}
   - number: 23
     title: "第23回 落ちていく人には世界が平らに見える"
     date: 2026-12-02

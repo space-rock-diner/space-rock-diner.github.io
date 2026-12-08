@@ -25,6 +25,15 @@ show_links:
   youtube: "https://www.youtube.com/playlist?list=PLNR17gdMWopE"
 
 episodes:
+  - number: 25
+    title: "第25回 自作シンセが簡単にできる時代"
+    date: 2026-12-09
+    description: "オダキンの家はすき焼き、カワヤンの家はローストビーフ。どちらも牛である。レンタル畑の春菊と、結婚四周年の日立牛。話はカワヤンが育った大阪の枚方へ、関西弁を直した高校時代へ、昭和のスーパーの脇のトイレの痰壺へと流れていく。後半、カワヤンが AI と作ったシンセと、作りかけの曲を聞かせてくれる。十二の音をランダムに鳴らすだけでは、ただ不吉になる。そこに人の手が入ると、曲になる。この曲を、番組の BGM にすることになった。"
+    recording: "2026.11.9 収録 1/4"
+    links:
+      listen: "https://listen.style/p/space-rock-diner/ep25"
+    references:
+      - {label: "Massive Attack（ブリストルのトリップホップ。カワヤンが 2000 年ごろまで聞いていた）", url: "https://www.massiveattack.co.uk/"}
   - number: 24
     title: "第24回 わざとCDの裏に傷をつける"
     date: 2026-12-05

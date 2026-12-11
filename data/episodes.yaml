@@ -25,6 +25,15 @@ show_links:
   youtube: "https://www.youtube.com/playlist?list=PLNR17gdMWopE"
 
 episodes:
+  - number: 26
+    title: "第26回 メロトロンは八秒で終わる"
+    date: 2026-12-12
+    description: "オダキンはシンセにまったく詳しくない。そこでカワヤンが、中学生に話すつもりで元祖からたどりはじめる。教会のパイプオルガン。建物ひとつ分の大きさで、演奏を電話線で各家庭に届けようとした楽器。手を触れずに鳴らすテルミン。パイプオルガンを置けない教会のために作られたハモンドオルガンは、やがてロックで歪まされる。鍵盤を付けたモーグのシンセはミュージシャンに届き、付けなかったほうは大学に納まった。磁気テープを鳴らすメロトロンは、押し続けても八秒で止まる。カワヤンは、じつは鍵盤オタクだった。"
+    recording: "2026.11.9 収録 2/4"
+    links:
+      listen: "https://listen.style/p/space-rock-diner/ep26"
+    references:
+      - {label: "Wendy Carlos『Switched-On Bach』（モーグで弾いたバッハ。本人のサイト）", url: "https://www.wendycarlos.com/+sob.html"}
   - number: 25
     title: "第25回 自作シンセが簡単にできる時代"
     date: 2026-12-09

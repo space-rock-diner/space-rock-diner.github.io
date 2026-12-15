@@ -25,6 +25,17 @@ show_links:
   youtube: "https://www.youtube.com/playlist?list=PLNR17gdMWopE"
 
 episodes:
+  - number: 27
+    title: "第27回 どう見ても楽器には見えません"
+    date: 2026-12-16
+    description: "冨田勲は大阪万博でシンセサイザーのバッハを聞き、モーグ博士に直接連絡した。当時の値段で一千万円。羽田の税関は、つまみだらけで鍵盤の見当たらない箱を、楽器と認めなかった。説明書もない機械の線をつなぎ続けてできた『月の光』は、日本のレコード会社では効果音の棚をすすめられ、アメリカで先に売れた。YMO も、海の向こうで先に売れた。話は、プロとアマの境目を消したヤマハの DX7 と、友だちの家を渡り歩いたパソコンのゲームへ。カワヤンが人生でいちばん欲しいシンセは、六十七万円ほどで買える。買ったあとで喜びが二倍三倍になるものだけに、買う値打ちがある、とオダキンは言う。"
+    recording: "2026.11.9 収録 3/4"
+    links:
+      listen: "https://listen.style/p/space-rock-diner/ep27"
+    references:
+      - {label: "冨田勲（ソニーミュージック。『月の光』は 1974 年、初めての本格的なシンセの作品）", url: "https://www.sonymusic.co.jp/artist/IsaoTomita/profile/"}
+      - {label: "YELLOW MAGIC ORCHESTRA（ソニーミュージック）", url: "https://www.sonymusic.co.jp/artist/YellowMagicOrchestra/"}
+      - {label: "Sequential Prophet-5（カワヤンが人生でいちばん欲しいシンセ。今の復刻版）", url: "https://sequential.com/classics-reissued/prophet-5-10/"}
   - number: 26
     title: "第26回 メロトロンは八秒で終わる"
     date: 2026-12-12

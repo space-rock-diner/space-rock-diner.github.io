@@ -25,6 +25,13 @@ show_links:
   youtube: "https://www.youtube.com/playlist?list=PLNR17gdMWopE"
 
 episodes:
+  - number: 28
+    title: "第28回 完全に作業音声"
+    date: 2026-12-19
+    description: "さっきのかっこいい曲を、一時間ぶんそのまま送ってほしい。ところが、ファイルをひとつ渡すのが難しい。カワヤンはドロップボックスに有料プランをすすめられるのが嫌いで、前に GitHub に上げた曲は届いていなかった。ふたりはそれぞれの AI に相談しはじめる。書き出しを待つあいだに、電気屋の店先に並んでいた電子キーボードの話。容量を空けるために古いファイルを消しながら、カワヤンは、データはいつか消えると悟った日のことを話す。後半は、ほぼ作業の音。こんなものを配信した人はあまりいないだろう、とオダキンは言う。"
+    recording: "2026.11.9 収録 4/4"
+    links:
+      listen: "https://listen.style/p/space-rock-diner/ep28"
   - number: 27
     title: "第27回 どう見ても楽器には見えません"
     date: 2026-12-16

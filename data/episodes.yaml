@@ -25,6 +25,16 @@ show_links:
   youtube: "https://www.youtube.com/playlist?list=PLNR17gdMWopE"
 
 episodes:
+  - number: 29
+    title: "第29回 番外編　いつかはプログレ"
+    date: 2026-12-23
+    description: "番外編。カワヤンの店に、Evraak のメンバーがほぼ全員集まった。来られなかったのは、三十九度の熱を出したシバヤンだけ。オダキンは、録る前からもう酔っている。サックスのテンさんは、好きにやってくれと言われて吹いてきた。ダメと言われた覚えはないが、飲んでいたので覚えていないだけかもしれない。リーダーのハヤオさんは、ある日カワヤンから届いた「プログレやろうぜ」から始まったいきさつを語る。いつかはプログレ、とずっと思っていたのだという。キーボードを探していたら、サックスが来た。最初のライブは、ボーカルの瀬尾さんの誕生日だった。最後に、食べたいカレーを聞かれて、全部、と答える。"
+    recording: "2026.11.22 収録"
+    links:
+      listen: "https://listen.style/p/space-rock-diner/ep29"
+    references:
+      - {label: "Evraak 公式ディスコグラフィー", url: "https://evraak.com/discoglaphy/"}
+      - {label: "カレー堂えぴす（茨城・守谷）", url: "https://currydo-epice.com/"}
   - number: 28
     title: "第28回 完全に作業音声"
     date: 2026-12-19

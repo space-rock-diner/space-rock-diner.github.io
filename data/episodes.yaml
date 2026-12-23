@@ -8,6 +8,7 @@
 #   recording:   収録日と分割の 1 行 (例「2026.8.17 収録 1/3」)。回のページの下に小さく出す。
 #                題には入れない (所有者判断、2026-10-07)。省けば出さない
 #   links:       配信先 URL (key = listen / spotify / apple / amazon / youtube、無いものは省略)
+#   player:      false でその回だけ LISTEN の埋め込みプレーヤーを出さない (省けば出す)
 #   references:  この回に出てきたもの (list of {label, url})。話で取り上げた番組・作品・講演への
 #                リンクだけ。解説 (Wikipedia 等)・関連の記事や論文・ついでに名前が出ただけの施設は
 #                入れない (所有者判断)。Amazon は tracking param なしの /dp/ASIN 形
@@ -301,6 +302,7 @@ episodes:
     date: 2026-09-23
     description: "箱を開けるまで猫の生死が決まらないなら、決めているのは誰なのか。時間は進んでいるのではなく、ずれているだけかもしれない。映画『メッセージ』の宇宙人は、たぶんそれを一筆で書く。"
     recording: "2026.8.17 収録 2/3"
+    player: false   # LISTEN のプレーヤーが、直す前の誤変換の文を出し続けるため (2026-12-24 も同じ)。新しい文になったらこの行を消す
     links:
       listen: "https://listen.style/p/space-rock-diner/ep2"
     references:

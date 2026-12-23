@@ -441,9 +441,10 @@ def ep_date(e: dict) -> str:
 def player(e: dict, site: dict) -> str:
     """LISTEN の埋め込みプレーヤー (LISTEN の oEmbed が返す形 = <回の URL>/player、高さ 178px)。
     ページを離れずに聴ける。site.yaml の listen_player が true のときだけ、LISTEN の URL がある回に出す。
-    選べるのは色 (theme = auto / light / dark) だけで、プレーヤーには LISTEN の文字起こしの抜粋も出る。"""
+    選べるのは色 (theme = auto / light / dark) だけで、プレーヤーには LISTEN の文字起こしの抜粋も出る。
+    回の player: false でその回だけ出さない (リンクは残る)。"""
     url = str((e.get("links") or {}).get("listen") or "")
-    if site.get("listen_player") is not True or not re.fullmatch(r"https://listen\.style/p/[^/?#]+/[^/?#]+", url):
+    if site.get("listen_player") is not True or e.get("player") is False or not re.fullmatch(r"https://listen\.style/p/[^/?#]+/[^/?#]+", url):
         return ""
     return (f'      <iframe class="player" src="{esc(url)}/player?theme=light" title="{esc(e["title"])}（LISTEN のプレーヤー）"'
             ' loading="lazy" scrolling="no"></iframe>\n')
